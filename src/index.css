@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-bg-base: #f8fafc;
+  --color-sidebar: #ffffff;
+  --color-text-dark: #1e293b;
+  --color-text-light: #64748b;
+  --color-border-base: #e2e8f0;
+  --color-accent-blue: #eff6ff;
+  --color-success-base: #10b981;
+}
+
+body {
+  @apply bg-bg-base text-text-dark;
+}

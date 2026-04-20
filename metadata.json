@@ -1,0 +1,6 @@
+{
+  "name": "Student Admin Dashboard",
+  "description": "A professional admin dashboard for managing student records connected to Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
